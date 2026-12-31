@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "nl.creepercatvision.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CreeperEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
