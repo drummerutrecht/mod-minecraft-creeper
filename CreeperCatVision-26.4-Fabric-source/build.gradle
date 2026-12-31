@@ -26,6 +26,8 @@ processResources {
         expand "version": project.version
     }
 }
+
+java {
     withSourcesJar()
 }
 
