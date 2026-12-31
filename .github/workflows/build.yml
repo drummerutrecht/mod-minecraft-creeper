@@ -33,4 +33,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: CreeperCatVision
-          path: build/libs/*.jar
+          path: CreeperCatVision-26.4-Fabric-source/build/libs/*.jar
