@@ -26,6 +26,7 @@ jobs:
           gradle-version: '9.8.0'
 
       - name: Build mod
+        working-directory: CreeperCatVision-26.4-Fabric-source
         run: gradle build
 
       - name: Upload JAR
